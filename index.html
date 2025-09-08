@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interact — Digital Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Interact Portfolio</h1>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Hi, I'm <span class="accent">Gnana sowndari</span></h2>
+      <p>I create interactive digital portfolios using HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="projectList"></div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Passionate about web development and interactive UI design.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <label>
+          Name <input type="text" name="name" required>
+        </label>
+        <label>
+          Email <input type="email" name="email" required>
+        </label>
+        <label>
+          Message <textarea name="message" required></textarea>
+        </label>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Interact Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
